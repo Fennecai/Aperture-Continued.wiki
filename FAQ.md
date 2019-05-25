@@ -32,9 +32,9 @@ The todo list is not done in any particular order per-se. As such, moving your i
 ### Is this just a re-upload of "The Aperture?"
 No. this has many updates, fixes, and improvements. Please see the above question, "Is CrishNate (the original creator of "the aperture") working on this? is he ok with this?"
 
-###Can you add ___ and ___?
+### Can you add ___ and ___?
 Maybe. Please, [Submit](https://github.com/Fennecai/Aperture-Continued/issues/new/choose) your suggestions, one at a time, and I may consider adding them.
 
-###Help scary stickman joe take over the internet or he will kill you by 10:00pm tomorrow because this is super scary!
+### Help scary stickman joe take over the internet or he will kill you by 10:00pm tomorrow because this is super scary!
 Please do not leave comments liek this. I havent had to ask so far; But im asking now ahead of time.
 No matter how scary a message is on the internet or how funny it may seem to copy it and paste it everywhere; I assure you- 100% of those messages are fake. You cannot escape a scary fictional character or help a funny one by posting the messages everywhere. All you can gain from such a message is, potentially, a ban from steam, GitHub, or both.
